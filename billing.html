@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Billing Page</title>
+  <link rel="stylesheet" href="css/billing.css" />
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Header -->
+  <div class="top-bar">
+    <div class="avatar">AI</div>
+    <a href="#" class="download">Download Receipt</a>
+  </div>
+
+  <!-- Cards -->
+  <div class="cards">
+    <div class="card">
+      <h3>Receipt</h3>
+      <p><span>Invoice Number:</span> 123456789</p>
+      <p><span>Date of Purchase:</span> June 1, 2023</p>
+      <p><span>Item:</span> 1-1 Service - Property Inspection</p>
+      <hr />
+      <p class="total">Total Amount: $150</p>
+    </div>
+
+    <div class="card">
+      <h3>Details</h3>
+      <p><span>Payment Method:</span> Credit Card ending in 1234</p>
+      <p><span>Billing Address:</span> 456 Main Street, Anytown, Pakistan</p>
+      <p><span>Postal Code:</span> 12345</p>
+    </div>
+  </div>
+
+  <!-- Table -->
+  <div class="table">
+    <div class="table-header">
+      <span>Invoice Number</span>
+      <span>Date</span>
+      <span>Item</span>
+      <span>Amount</span>
+      <span>Status</span>
+    </div>
+
+    <div class="table-row">
+      <span>INV-001</span>
+      <span>2023-06-01</span>
+      <span>1-1 Service - Inspection</span>
+      <span>$150.00</span>
+      <span class="paid">Paid</span>
+    </div>
+
+    <div class="table-row">
+      <span>INV-002</span>
+      <span>2023-06-15</span>
+      <span>Premium Listing Upgrade</span>
+      <span>$50.00</span>
+      <span class="pending">Pending</span>
+    </div>
+
+    <div class="table-row">
+      <span>INV-003</span>
+      <span>2023-07-02</span>
+      <span>Featured Property Listing</span>
+      <span>$150.00</span>
+      <span class="due">Due</span>
+    </div>
+
+    <div class="table-row">
+      <span>INV-004</span>
+      <span>2023-07-15</span>
+      <span>Monthly Subscription</span>
+      <span>$100.00</span>
+      <span class="overdue">Overdue</span>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
